@@ -1,0 +1,4 @@
+body { padding-top: 70px; }
+.hero { padding: 60px 0; }
+.project-card { transition: transform .15s ease-in-out; }
+.project-card:hover { transform: translateY(-6px); }
